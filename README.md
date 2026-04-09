@@ -9,4 +9,4 @@ Fireblocks x Stacks is an enterprise-grade desktop application that bridges inst
 * Token Management - Transfer STX and SIP-010 fungible tokens with full transaction visibility and history tracking
 
 ### Download Links:
-* *Latest* [1.0.0](https://github.com/fireblocks/stacks-app/releases/tag/1.0.0)
+* **Latest** [1.0.0](https://github.com/fireblocks/stacks-app/releases/tag/1.0.0)
