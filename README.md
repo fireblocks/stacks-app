@@ -10,7 +10,8 @@ Fireblocks x Stacks is an enterprise-grade desktop application that bridges inst
 
 ### Download Links:
 
-* **Latest** [1.2.0](https://github.com/fireblocks/stacks-app/releases/tag/v1.2.0)
+* **Latest** [1.3.0](https://github.com/fireblocks/stacks-app/releases/tag/v1.3.0)
+* [1.2.0](https://github.com/fireblocks/stacks-app/releases/tag/v1.2.0)
 * [1.1.0](https://github.com/fireblocks/stacks-app/releases/tag/v1.1.0)
 * [1.0.3](https://github.com/fireblocks/stacks-app/releases/tag/v1.0.3) 
 * [1.0.2](https://github.com/fireblocks/stacks-app/releases/tag/v1.0.2)
